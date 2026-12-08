@@ -1,0 +1,25 @@
+prefer-no-csd
+
+clipboard {
+    disable-primary
+}
+
+screenshot-path null
+
+hotkey-overlay {
+    skip-at-startup
+}
+
+cursor {
+    xcursor-size 24
+    hide-when-typing
+    hide-after-inactive-ms 1000
+}
+
+spawn-at-startup "noctalia"
+spawn-sh-at-startup "fcitx5 -d"
+spawn-sh-at-startup "XDG_MENU_PREFIX=arch- kbuildsycoca6"
+
+debug {
+    honor-xdg-activation-with-invalid-serial
+}

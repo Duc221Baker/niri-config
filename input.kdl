@@ -1,0 +1,31 @@
+input {
+    mod-key "Super"
+    disable-power-key-handling
+
+    keyboard {
+        xkb {
+        }
+        numlock
+    }
+
+    mouse {
+        accel-speed 1.0
+        accel-profile "flat"
+        scroll-factor 1.6
+    }
+
+    touchpad {
+        tap
+        dwt
+        natural-scroll
+        accel-profile "adaptive"
+        accel-speed 1.0
+        scroll-factor 1.0
+        scroll-method "two-finger"
+        click-method "clickfinger"
+        tap-button-map "left-right-middle"
+    }
+
+    trackpoint {
+    }
+}

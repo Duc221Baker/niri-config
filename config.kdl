@@ -1,0 +1,7 @@
+include "general.kdl"
+include "input.kdl"
+include "output.kdl"
+include "layout.kdl"
+include "appearance.kdl"
+include "rule.kdl"
+include "keybinds.kdl"

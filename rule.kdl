@@ -1,0 +1,47 @@
+window-rule {
+    geometry-corner-radius 10
+    clip-to-geometry true
+    background-effect {
+        blur true
+        xray false
+    }
+}
+
+window-rule {
+    match app-id=r#"^dev\.noctalia\.Noctalia$"#
+    open-floating true
+    default-column-width { fixed 1020; }
+    default-window-height { fixed 900; }
+}
+
+window-rule {
+    match title=r#"^(Picture-in-Picture|Picture in picture)$"#
+    open-floating true
+    open-maximized false
+    default-floating-position x=20 y=20 relative-to="bottom-right"
+}
+
+window-rule {
+    match title=r#"^notificationtoasts_.+_desktop"#
+    open-floating true
+    default-floating-position x=0 y=0 relative-to="bottom-right"
+    open-focused false
+}
+
+layer-rule {
+    match namespace="^noctalia-backdrop"
+    place-within-backdrop true
+}
+
+layer-rule {
+    match namespace=r#"^noctalia-(bar-[^"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^"]*)$"#
+    background-effect {
+        blur true
+        xray false
+    }
+    popups {
+        background-effect {
+            blur true
+        }
+    }
+}
