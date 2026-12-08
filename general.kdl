@@ -12,7 +12,6 @@ hotkey-overlay {
 
 cursor {
     xcursor-size 24
-    hide-when-typing
     hide-after-inactive-ms 1000
 }
 

@@ -18,12 +18,15 @@ binds {
     Mod+Shift+5 { move-column-to-workspace 8; }
 
     Mod+T repeat=false { spawn "kitty"; }
-    Mod+X repeat=false { spawn "dolphin"; }
-    Ctrl+Alt+Shift+Super+E repeat=false { spawn "dolphin"; }
-    Mod+K repeat=false { close-window; }
-    Mod+B repeat=false { spawn "firefox"; }
-    Mod+C repeat=false { spawn "chromium"; }
-    Mod+N repeat=false { spawn "kate"; }
+    Ctrl+Alt+Shift+Super+B repeat=false { spawn "foliate"; }
+    Ctrl+Alt+Shift+Super+C repeat=false { spawn "chromium"; }
+    Ctrl+Alt+Shift+Super+D repeat=false { spawn "dolphin"; }
+    Ctrl+Alt+Shift+Super+F repeat=false { spawn "firefox"; }
+    Ctrl+Alt+Shift+Super+K repeat=false { spawn "kate"; }
+    Ctrl+Alt+Shift+Super+O repeat=false { spawn "flatpak" "run" "com.obsproject.Studio"; }
+    Ctrl+Alt+Shift+Super+T repeat=false { spawn "Telegram"; }
+
+    Mod+C repeat=false { close-window; }
     Mod+O repeat=false { toggle-overview; }
     Mod+Shift+Escape allow-inhibiting=false repeat=false { toggle-keyboard-shortcuts-inhibit; }
 
@@ -46,28 +49,40 @@ binds {
     Mod+Ctrl+P allow-when-locked=true repeat=false { spawn "noctalia" "msg" "dpms-off"; }
     Mod+Ctrl+L allow-when-locked=true repeat=false { spawn-sh "noctalia msg session lock && noctalia msg dpms-off"; }
 
-    Mod+A { focus-column-left; }
-    Mod+D { focus-column-right; }
+    Mod+H { focus-column-left; }
+    Mod+J { focus-window-down; }
+    Mod+K { focus-window-up; }
+    Mod+L { focus-column-right; }
+
     Mod+Left { focus-column-left; }
     Mod+Down { focus-window-down; }
     Mod+Up { focus-window-up; }
     Mod+Right { focus-column-right; }
-    Mod+H { focus-column-left; }
-    Mod+L { focus-column-right; }
+
+    Mod+Shift+H { move-column-left; }
+    Mod+Shift+J { move-window-down; }
+    Mod+Shift+K { move-window-up; }
+    Mod+Shift+L { move-column-right; }
 
     Mod+Shift+Left { move-column-left; }
     Mod+Shift+Down { move-window-down; }
     Mod+Shift+Up { move-window-up; }
     Mod+Shift+Right { move-column-right; }
 
+    Mod+BracketLeft  { consume-or-expel-window-left; }
+    Mod+BracketRight { consume-or-expel-window-right; }
+    Mod+Comma  { consume-window-into-column; }
+    Mod+Period { expel-window-from-column; }
+
     Mod+WheelScrollUp cooldown-ms=150 { focus-column-left; }
     Mod+WheelScrollDown cooldown-ms=150 { focus-column-right; }
 
     Mod+Shift+V repeat=false { toggle-window-floating; }
     Mod+Ctrl+V repeat=false { switch-focus-between-floating-and-tiling; }
+
     Mod+F repeat=false { maximize-column; }
     Mod+Shift+F repeat=false { fullscreen-window; }
-    Ctrl+Alt+Shift+Super+F repeat=false { fullscreen-window; }
+
     Mod+R { switch-preset-column-width; }
     Mod+Shift+R { switch-preset-column-width-back; }
     Mod+Minus { set-column-width "-5%"; }
